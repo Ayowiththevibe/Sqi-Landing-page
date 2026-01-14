@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+.Hero-name {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 600px;
+    width: 100%;
+    background-color: #fffef7;  
+    padding: 60px 80px;
+}
+
+.Hero-text {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 600px;  
+    flex: 1;  
+    text-align: left;
+}
+
+.Hero-text h1 {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 75px;  
+    font-weight: 700;
+    color: #000e42;
+    line-height: 0.9;  
+    text-align: left;
+}
+
+.Hero-text p {
+    font-size: 1.1rem;
+    color: #4a4a4a;
+    line-height: 1.6;
+    text-align: left;
+}
+
+.Hero-text button {
+    width: 130px;
+    background-color: #011972;
+    color: white;
+    padding: 18px;
+    border: none;
+    border-radius: 5px; 
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer; 
+}
+
+.Hero-text button:hover {
+    background-color: #001554; 
+}
+
+.Hero-name img {
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+    flex-shrink: 0;
+}

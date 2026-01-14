@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  
+}
+
+.Nav-bar {
+  display: flex;
+  height: 80px;
+  width: 100vw;
+  background-color: white;
+  padding: 40px;
+  gap: 400px;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.left-bar {
+    display: flex;
+    gap: 30px;
+    color: black;
+}
+
+.Nav-bar img {
+    object-fit: cover;
+    height: 60px;
+    margin-left: 200px;
+}

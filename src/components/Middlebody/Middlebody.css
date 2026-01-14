@@ -1,0 +1,119 @@
+.Container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.leftside-container {
+    flex: 1;
+    max-width: 500px;
+    text-align: start;
+}
+
+.leftside-container h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.leftside-container > p {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.leftside-container > a {
+    color: #0066cc;
+    text-decoration: underline;
+    font-size: 0.95rem;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+.software,
+.Product-design {
+    background: linear-gradient(135deg, #e8f4f8 0%, #d4e8e0 100%);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    border: 2px solid #b8d4c8;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.Product-design {
+    background: linear-gradient(135deg, #f5e6d3 0%, #e8d4b8 100%);
+    border: 2px solid #d4c4a8;
+}
+
+.rightside-container {
+    flex: 1;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    text-align: start;
+}
+
+.data {
+    background: linear-gradient(135deg, #fffacd 0%, #f0e68c 100%);
+    border-radius: 20px;
+    padding: 30px;
+    border: 2px solid #e6d66f;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.digital {
+    background: linear-gradient(135deg, #ffe4e1 0%, #ffc0cb 100%);
+    border-radius: 20px;
+    padding: 30px;
+    border: 2px solid #ffb6c1;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.image-boxs {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.image-boxs img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.software h2,
+.Product-design h2,
+.data h2,
+.digital h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.software p,
+.Product-design p,
+.data p,
+.digital p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.software a,
+.Product-design a,
+.data a,
+.digital a {
+    color: #0066cc;
+    text-decoration: underline;
+    font-size: 0.95rem;
+    display: inline-block;
+    font-weight: 500;
+}

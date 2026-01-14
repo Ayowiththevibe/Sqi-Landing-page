@@ -1,0 +1,136 @@
+.fullContent {
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+
+
+.fullContent h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #1a1a5e;
+    text-align: start;
+    margin-bottom: 50px;
+}
+
+.contentsinfull {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+.first-box,
+.second-box,
+.third-box {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    background: white;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); */
+    text-align: start;
+    gap: 30px;
+}
+
+.first-box .top,
+.second-box .top,
+.third-box .top {
+    
+    padding: 20px 20px 0 20px;
+}
+
+.image-box {
+    width: 100%;
+    height: 370px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    z-index: -1;
+    flex-shrink: 0;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: grayscale();
+    z-index: -1;
+}
+
+.top h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1a1a5e;
+    margin: 0 0 10px 0;
+}
+
+.top p:nth-of-type(1) {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+    margin: 10px 0;
+}
+
+.top p:nth-of-type(2) {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1a1a5e;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.top hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 20px 0 0 0;
+}
+
+.down {
+    padding: 30px 20px;
+    background: white;
+}
+
+.down h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a5e;
+    margin: 0 0 20px 0;
+    letter-spacing: 0.5px;
+}
+
+.textnline {
+    margin-bottom: 15px;
+}
+
+.textnline p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #333;
+    margin: 0 0 8px 0;
+}
+
+.textnline p strong,
+.textnline p b {
+    color: #1a1a5e;
+    font-weight: 600;
+}
+
+.textnline hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0;
+}
+
+.top hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0;
+    width: 70px;    
+}
+
+.second-box,
+.third-box {
+    margin-top: 0;
+}
